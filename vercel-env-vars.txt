@@ -1,0 +1,6 @@
+# Environment Variables for Vercel Deployment
+# Add these in your Vercel project settings under Environment Variables
+
+DATABASE_URL=postgresql://neondb_owner:npg_S7Ve6hinJuaj@ep-cool-rain-a1ik7jxc-pooler.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+
+NODE_ENV=production
